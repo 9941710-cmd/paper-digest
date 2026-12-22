@@ -1,19 +1,4 @@
 {
-  "https://doi.org/10.1016/j.optlastec.2026.116480": {
-    "sent_at": "2026-09-23T04:07:38.193819+00:00"
-  },
-  "https://www.semanticscholar.org/paper/5e17d3bd8a36d9b9095a9717a578921ead3a648d": {
-    "sent_at": "2026-09-23T04:07:42.704855+00:00"
-  },
-  "https://doi.org/10.47852/bonviewjcce62027976": {
-    "sent_at": "2026-09-23T04:07:47.644519+00:00"
-  },
-  "http://arxiv.org/abs/2506.22308v1": {
-    "sent_at": "2026-09-23T04:07:51.568896+00:00"
-  },
-  "http://arxiv.org/abs/1603.06960v1": {
-    "sent_at": "2026-09-23T04:07:56.426505+00:00"
-  },
   "https://www.semanticscholar.org/paper/3a567bd6706a1e2a179d61cf7d695196f5544e80": {
     "sent_at": "2026-09-24T04:03:08.008461+00:00"
   },
@@ -1261,5 +1246,8 @@
   },
   "https://doi.org/10.1016/j.optlastec.2026.117532": {
     "sent_at": "2026-12-21T04:51:20.538922+00:00"
+  },
+  "https://doi.org/10.1002/smll.77083": {
+    "sent_at": "2026-12-22T06:11:41.929746+00:00"
   }
 }
