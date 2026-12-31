@@ -1,19 +1,4 @@
 {
-  "https://www.semanticscholar.org/paper/e362724c9abfec8bdd6ccb2f2ac72445ea69b030": {
-    "sent_at": "2026-10-02T04:57:03.564595+00:00"
-  },
-  "https://www.semanticscholar.org/paper/bb58a0f04cb18fa00c2902e346f79edee4cb96ca": {
-    "sent_at": "2026-10-02T04:57:07.985880+00:00"
-  },
-  "https://www.semanticscholar.org/paper/b3056f32dcba5b4f2219582d1587ea5dd1b8065a": {
-    "sent_at": "2026-10-02T04:57:14.348432+00:00"
-  },
-  "https://www.semanticscholar.org/paper/d9d26dc65a2f5d674bccf8ded4a6c83790f52cc7": {
-    "sent_at": "2026-10-02T04:57:19.863888+00:00"
-  },
-  "https://www.semanticscholar.org/paper/f549713d3e8fc4872b2a3c314e474a76efad711f": {
-    "sent_at": "2026-10-02T04:57:24.882466+00:00"
-  },
   "https://doi.org/10.1364/opticaopen.34021653": {
     "sent_at": "2026-10-03T04:39:46.909870+00:00"
   },
@@ -1183,5 +1168,11 @@
   },
   "https://doi.org/10.5281/zenodo.25679191": {
     "sent_at": "2026-12-30T05:44:36.689129+00:00"
+  },
+  "https://doi.org/10.54097/ijesd.474": {
+    "sent_at": "2026-12-31T05:49:56.299954+00:00"
+  },
+  "https://doi.org/10.1016/j.nxmate.2026.104369": {
+    "sent_at": "2026-12-31T05:49:56.299954+00:00"
   }
 }
